@@ -44,7 +44,7 @@ docker run -it --rm -v ${PWD}:/project dmcubuilder make PREFIX="wine /gnu-68hc1x
 docker run -it --rm -v ${PWD}:/project dmcubuilder make PREFIX="wine /gnu-68hc1x/app/bin/m6811-elf-" SUFFIX=".exe" CUSTOM=0
 ```
 
-The resulting `dmcu.d.hex` file should be placed in the `wiiu` folder on your SD Card and loaded using [evWii](https://github.com/GaryOderNichts/evwii)'s "Load DMCU Firmware from SD Card" option.
+evWii already bundles a build of OpenDMCUFirm, which is used when its "DMCU Source" option is set to "OpenDMCUFirm". To use your own build instead, place the resulting `dmcu.d.hex` file in the `wiiu` folder on your SD Card and set [evWii](https://github.com/GaryOderNichts/evwii)'s "DMCU Source" option to "SD Card".
 
 ## References
 

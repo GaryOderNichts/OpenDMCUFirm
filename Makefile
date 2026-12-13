@@ -1,5 +1,7 @@
 #---------------------------------------------------------------------------------
 .SUFFIXES:
+# Remove a target whose recipe failed, so a half written dmcu.d.hex is not reused
+.DELETE_ON_ERROR:
 #---------------------------------------------------------------------------------
 
 TOPDIR ?= $(CURDIR)

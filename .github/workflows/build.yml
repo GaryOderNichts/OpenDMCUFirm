@@ -10,14 +10,14 @@ jobs:
       options: --security-opt seccomp=unconfined
 
     steps:
-      - uses: actions/checkout@main
+      - uses: actions/checkout@v7
 
       - name: Build binary
         env:
           WINEPREFIX: /root/.wine
         run: make PREFIX='wine /gnu-68hc1x/app/bin/m6811-elf-' SUFFIX='.exe'
 
-      - uses: actions/upload-artifact@main
+      - uses: actions/upload-artifact@v7
         with:
           name: OpenDMCUFirm
           path: dmcu.d.hex
